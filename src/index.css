@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  @page {
+    size: A4;
+    margin: 2cm;
+  }
+
+  .print\:hidden {
+    display: none !important;
+  }
+
+  body {
+    font-size: 12pt;
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 24pt;
+    page-break-after: avoid;
+  }
+
+  h2 {
+    font-size: 18pt;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 14pt;
+    page-break-after: avoid;
+  }
+
+  table {
+    page-break-inside: avoid;
+  }
+
+  pre {
+    page-break-inside: avoid;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+  .dark\:bg-gray-900,
+  .dark\:bg-gray-800,
+  .bg-gray-50 {
+    background-color: white !important;
+  }
+
+  .dark\:text-gray-100,
+  .dark\:text-gray-300,
+  .text-gray-700,
+  .text-gray-800 {
+    color: black !important;
+  }
+}
